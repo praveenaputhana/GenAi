@@ -1,0 +1,66 @@
+[
+  {
+    "request_id": "61ee6049-3a71-4095-9659-e95e91f33187",
+    "timestamp": "2026-11-23T03:20:08.170197+00:00",
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "prompt": "What is a rate limit?",
+    "system": "Answer in one sentence.",
+    "text": "",
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "thinking_tokens": 0,
+    "latency_ms": 69.4,
+    "cost_usd": 0.0,
+    "attempts": 1,
+    "ok": false,
+    "error": "ClientError: 403 PERMISSION_DENIED. {'error': {'code': 403, 'message': 'The Gemini API free tier is not available for this project. To use the Gemini API, please set up billing to upgrade to the paid tier at https://aistudio.google.com/billing. For more information, see https://ai.google.dev/gemini-api/docs/troubleshooting#project-unavailable.', 'status': 'PERMISSION_DENIED'}}",
+    "tags": {
+      "experiment": "exp03"
+    },
+    "total_tokens": 0
+  },
+  {
+    "request_id": "43a26ad4-2335-4c71-8963-47cf3a3f961c",
+    "timestamp": "2026-11-23T03:20:08.234933+00:00",
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "prompt": "Give one reason to log every LLM call.",
+    "system": "Answer in one sentence.",
+    "text": "",
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "thinking_tokens": 0,
+    "latency_ms": 64.3,
+    "cost_usd": 0.0,
+    "attempts": 1,
+    "ok": false,
+    "error": "ClientError: 403 PERMISSION_DENIED. {'error': {'code': 403, 'message': 'The Gemini API free tier is not available for this project. To use the Gemini API, please set up billing to upgrade to the paid tier at https://aistudio.google.com/billing. For more information, see https://ai.google.dev/gemini-api/docs/troubleshooting#project-unavailable.', 'status': 'PERMISSION_DENIED'}}",
+    "tags": {
+      "experiment": "exp03"
+    },
+    "total_tokens": 0
+  },
+  {
+    "request_id": "7078b89d-7191-4780-bf4d-2439f987a794",
+    "timestamp": "2026-11-23T03:20:12.796979+00:00",
+    "provider": "flaky-fake",
+    "model": "fake-model",
+    "prompt": "bad request test",
+    "system": null,
+    "text": "",
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "thinking_tokens": 0,
+    "latency_ms": 0.0,
+    "cost_usd": 0.0,
+    "attempts": 1,
+    "ok": false,
+    "error": "simulated HTTP 400",
+    "tags": {
+      "experiment": "exp03",
+      "case": "error_400"
+    },
+    "total_tokens": 0
+  }
+]
